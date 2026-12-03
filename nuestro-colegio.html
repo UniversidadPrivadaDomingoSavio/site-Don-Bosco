@@ -1,7 +1,6 @@
 <!doctype html>
 <html lang="es">
   <head>
-    <!-- Metadatos, tipografías y hojas de estilo de esta página. -->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Nuestro colegio · Colegio Don Bosco</title>
@@ -9,111 +8,269 @@
       name="description"
       content="Colegio Don Bosco Central, Santa Cruz de la Sierra."
     />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
+
     <link rel="stylesheet" href="css/styles.css" />
     <link rel="stylesheet" href="css/nuestro-colegio.css" />
-    <!-- Datos editables, componentes dinámicos y lógica compartida. -->
-<link rel="stylesheet" href="css/carruseles.css">
-<script src="js/contenido.js" defer></script>
-<script src="js/componentes.js" defer></script>
-<script src="js/main.js" defer></script>
+    <link rel="stylesheet" href="css/carruseles.css" />
+
+    <script src="js/contenido.js" defer></script>
+    <script src="js/componentes.js" defer></script>
+    <script src="js/nuestro-colegio.js" defer></script>
+    <script src="js/main.js" defer></script>
   </head>
+
   <body>
-    <!-- Encabezado compartido: se carga desde partials/header.html. -->
     <div id="header-placeholder"></div>
+
     <main>
-      <!-- Sección: contenido. -->
       <section class="banner">
         <div class="img" role="img" aria-label="Comunidad educativa"></div>
+
         <div class="wrap">
           <h1>Nuestro colegio</h1>
-          <div class="orn">
-            <i> </i>
-            <b> </b>
-            <i> </i>
+
+          <div class="orn" aria-hidden="true">
+            <i></i>
+            <b></b>
+            <i></i>
           </div>
         </div>
+
         <div class="gold-line"></div>
       </section>
-      <!-- Sección: inicial. -->
-      <section class="sec" id="inicial">
-        <div class="col">
-          <h2
-            style="
-              font-size: clamp(2rem, 4vw, 3rem);
-              color: var(--navy);
-              margin-bottom: 18px;
-            "
-          >
-            Nivel inicial
-          </h2>
-          <p>
-            Una etapa para descubrir, jugar y aprender en un ambiente de
-            acompañamiento y cuidado. La propuesta pedagógica y los horarios se
-            publicarán con la información oficial del colegio.
-          </p>
-          <div class="orn" style="margin-top: 24px">
-            <i> </i>
-            <b> </b>
-            <i> </i>
+
+      <!-- NIVEL INICIAL -->
+      <!-- El título y la estructura se editan aquí. -->
+      <section
+        class="sec nivel-section"
+        id="inicial"
+        aria-labelledby="inicial-titulo"
+      >
+        <div class="wrap">
+          <div class="head nivel-head">
+            <h2 id="inicial-titulo">Nivel inicial</h2>
           </div>
+
+          <div class="nivel-mosaico">
+            <div class="nivel-selector">
+              <p class="nivel-selector-titulo" id="inicial-selector-titulo">
+                Selecciona un curso
+              </p>
+
+              <div
+                class="nivel-cursos"
+                role="tablist"
+                aria-labelledby="inicial-selector-titulo"
+                aria-orientation="vertical"
+              ></div>
+            </div>
+
+            <div class="nivel-detalles"></div>
+          </div>
+
+          <p class="nivel-vacio" hidden>
+            Próximamente compartiremos la información de los cursos.
+          </p>
         </div>
       </section>
-      <!-- Sección: primaria. -->
-      <section class="sec bg-cream" id="primaria">
-        <div class="col">
-          <h2
-            style="
-              font-size: clamp(2rem, 4vw, 3rem);
-              color: var(--navy);
-              margin-bottom: 18px;
-            "
-          >
-            Nivel primaria
-          </h2>
-          <p>
-            Una etapa orientada al desarrollo de aprendizajes fundamentales,
-            habilidades y valores para la convivencia.
-          </p>
-          <div class="orn" style="margin-top: 24px">
-            <i> </i>
-            <b> </b>
-            <i> </i>
+
+      <!-- NIVEL PRIMARIA -->
+      <section
+        class="sec nivel-section bg-cream"
+        id="primaria"
+        aria-labelledby="primaria-titulo"
+      >
+        <div class="wrap">
+          <div class="head nivel-head">
+            <h2 id="primaria-titulo">Nivel primaria</h2>
           </div>
+
+          <div class="nivel-mosaico">
+            <div class="nivel-selector">
+              <p class="nivel-selector-titulo" id="primaria-selector-titulo">
+                Selecciona un curso
+              </p>
+
+              <div
+                class="nivel-cursos"
+                role="tablist"
+                aria-labelledby="primaria-selector-titulo"
+                aria-orientation="vertical"
+              ></div>
+            </div>
+
+            <div class="nivel-detalles"></div>
+          </div>
+
+          <p class="nivel-vacio" hidden>
+            Próximamente compartiremos la información de los cursos.
+          </p>
         </div>
       </section>
-      <!-- Sección: secundaria. -->
-      <section class="sec" id="secundaria">
-        <div class="col">
-          <h2
-            style="
-              font-size: clamp(2rem, 4vw, 3rem);
-              color: var(--navy);
-              margin-bottom: 18px;
-            "
-          >
-            Nivel secundaria
-          </h2>
-          <p>
-            Una etapa para fortalecer los conocimientos, el liderazgo juvenil y
-            la preparación para nuevos desafíos académicos y personales.
-          </p>
-          <div class="orn" style="margin-top: 24px">
-            <i> </i>
-            <b> </b>
-            <i> </i>
+
+      <!-- NIVEL SECUNDARIA -->
+      <section
+        class="sec nivel-section"
+        id="secundaria"
+        aria-labelledby="secundaria-titulo"
+      >
+        <div class="wrap">
+          <div class="head nivel-head">
+            <h2 id="secundaria-titulo">Nivel secundaria</h2>
           </div>
+
+          <div class="nivel-mosaico">
+            <div class="nivel-selector">
+              <p class="nivel-selector-titulo" id="secundaria-selector-titulo">
+                Selecciona un curso
+              </p>
+
+              <div
+                class="nivel-cursos"
+                role="tablist"
+                aria-labelledby="secundaria-selector-titulo"
+                aria-orientation="vertical"
+              ></div>
+            </div>
+
+            <div class="nivel-detalles"></div>
+          </div>
+
+          <p class="nivel-vacio" hidden>
+            Próximamente compartiremos la información de los cursos.
+          </p>
         </div>
       </section>
-      <!-- Infraestructura: slider y galería configurables en js/contenido.js. -->
-      <section class="sec bg-cream" id="infraestructura"><div class="wrap"><div class="head"><div class="eyebrow">Nuestro colegio</div><h2>Infraestructura</h2><p>Conoce los espacios de nuestra comunidad educativa.</p><div class="orn"><i></i><b></b><i></i></div></div><div id="carrusel-infraestructura"></div></div></section>
+
+      <noscript>
+        <p class="wrap">
+          Activa JavaScript para consultar los cursos de Inicial, Primaria y
+          Secundaria.
+        </p>
+      </noscript>
+
+      <!-- INFRAESTRUCTURA -->
+      <section class="sec bg-cream" id="infraestructura">
+        <div class="wrap">
+          <div class="head">
+            <div class="eyebrow">Nuestro colegio</div>
+
+            <h2>Infraestructura</h2>
+
+            <p>Conoce los espacios de nuestra comunidad educativa.</p>
+
+            <div class="orn" aria-hidden="true">
+              <i></i>
+              <b></b>
+              <i></i>
+            </div>
+          </div>
+
+          <div id="carrusel-infraestructura"></div>
+        </div>
+      </section>
     </main>
-    <!-- Pie compartido: se carga desde partials/footer.html. -->
+
+    <!--
+      PLANTILLAS
+
+      JavaScript copia estas estructuras y completa únicamente
+      los datos que están en los arreglos.
+    -->
+
+    <!-- Botón de selección de curso -->
+    <template id="plantilla-curso-boton">
+      <button
+        class="curso-tab"
+        type="button"
+        role="tab"
+        aria-selected="false"
+        tabindex="-1"
+      >
+        <span class="curso-icono" aria-hidden="true"></span>
+        <span class="curso-nombre"></span>
+      </button>
+    </template>
+
+    <!-- Panel del curso -->
+    <template id="plantilla-curso-panel">
+      <article class="curso-panel" role="tabpanel" tabindex="0" hidden>
+        <h3 class="curso-titulo"></h3>
+
+        <p class="curso-intro-areas">
+          Al finalizar el curso, se espera que los estudiantes puedan:
+        </p>
+
+        <ul class="curso-areas"></ul>
+      </article>
+    </template>
+
+    <!-- Materia y sus aprendizajes -->
+    <template id="plantilla-curso-area">
+      <li class="curso-area">
+        <h4 class="curso-area-titulo"></h4>
+        <ul class="curso-aprendizajes"></ul>
+      </li>
+    </template>
+
+    <!-- Ícono de Prekínder -->
+    <template id="icono-sol">
+      <svg viewBox="0 0 48 48" fill="none" aria-hidden="true" focusable="false">
+        <g stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path
+            d="M24 3v5M24 40v5M3 24h5M40 24h5M9 9l4 4M35 35l4 4M9 39l4-4M35 13l4-4"
+          />
+
+          <circle
+            cx="24"
+            cy="24"
+            r="12"
+            fill="currentColor"
+            fill-opacity=".12"
+          />
+
+          <path d="M19 27c2.5 4 7.5 4 10 0" />
+        </g>
+
+        <circle cx="19.5" cy="22" r="1.4" fill="currentColor" />
+
+        <circle cx="28.5" cy="22" r="1.4" fill="currentColor" />
+      </svg>
+    </template>
+
+    <!-- Ícono de Kínder -->
+    <template id="icono-cometa">
+      <svg viewBox="0 0 48 48" fill="none" aria-hidden="true" focusable="false">
+        <g
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            d="M25 4 40 16 25 33 10 16Z"
+            fill="currentColor"
+            fill-opacity=".12"
+          />
+
+          <path d="M25 4v29M10 16h30M25 33c0 5-10 3-10 8 0 3 5 3 7 2" />
+
+          <path
+            d="m16 35 5 3-5 3Zm10 6-4 2 4 3Z"
+            fill="currentColor"
+            fill-opacity=".2"
+          />
+        </g>
+      </svg>
+    </template>
+
     <div id="footer-placeholder"></div>
   </body>
 </html>

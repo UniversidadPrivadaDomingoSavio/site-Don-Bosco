@@ -1,1 +1,257 @@
-/* Estilos específicos de nuestro-colegio. */
+/* NUESTRO COLEGIO
+   Conserva las tipografías y colores de css/styles.css. */
+
+.nivel-section {
+  scroll-margin-top: 150px;
+}
+
+.nivel-head {
+  max-width: 780px;
+  margin-bottom: 44px;
+}
+
+.nivel-mosaico {
+  display: grid;
+  grid-template-columns: minmax(250px, 0.78fr) minmax(0, 1.8fr);
+  gap: clamp(24px, 4vw, 52px);
+  align-items: start;
+}
+
+.nivel-selector,
+.nivel-detalles {
+  min-width: 0;
+}
+
+.nivel-selector-titulo {
+  margin-bottom: 16px;
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: var(--navy);
+}
+
+.nivel-cursos {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.curso-tab {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 76px;
+  gap: 16px;
+  padding: 12px 18px;
+  border: 1px solid #dddfe5;
+  border-left: 3px solid transparent;
+  border-radius: 3px;
+  background: #fff;
+  color: var(--navy);
+  font: 500 1rem/1.4 var(--sans);
+  text-align: left;
+  cursor: pointer;
+  transition:
+    background-color 180ms,
+    color 180ms,
+    border-color 180ms;
+}
+
+.curso-icono {
+  display: grid;
+  place-items: center;
+  flex: 0 0 46px;
+  width: 46px;
+  height: 46px;
+  border: 1px solid #d8c598;
+  border-radius: 50%;
+  color: var(--wine);
+  font: 600 1.8rem/1 var(--serif);
+}
+
+.curso-icono:has(svg) {
+  border: 0;
+}
+
+.curso-icono svg {
+  display: block;
+  width: 43px;
+  height: 43px;
+}
+
+.curso-nombre {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (hover: hover) {
+  .curso-tab:hover {
+    background: var(--cream);
+    border-color: var(--gold);
+  }
+}
+
+.curso-tab[aria-selected="true"] {
+  background: var(--navy);
+  border-color: var(--navy);
+  border-left-color: var(--gold);
+  color: #fff;
+  font-weight: 600;
+}
+
+.curso-tab[aria-selected="true"] .curso-icono {
+  color: var(--gold-l);
+  border-color: var(--gold);
+}
+
+.curso-tab:focus-visible,
+.curso-panel:focus-visible {
+  outline: 3px solid var(--gold-d);
+  outline-offset: 3px;
+}
+
+.curso-panel {
+  position: relative;
+  padding: clamp(24px, 3vw, 40px);
+  border: 1px solid #e4dfd3;
+  border-top: 3px solid var(--gold);
+  border-radius: 3px;
+  background: #fff;
+  box-shadow: 0 10px 32px rgba(11, 31, 75, 0.04);
+  overflow-wrap: anywhere;
+}
+
+.nivel-mosaico[hidden],
+.curso-panel[hidden] {
+  display: none;
+}
+
+.curso-titulo {
+  margin-bottom: 22px;
+  color: var(--navy);
+  font-size: clamp(2rem, 3vw, 2.7rem);
+}
+
+.curso-intro-areas {
+  margin-bottom: 20px;
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+.curso-areas {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  list-style: none;
+}
+
+.curso-area {
+  border-top: 1px solid #e5ddcc;
+  padding-top: 14px;
+}
+
+.curso-area-titulo {
+  margin-bottom: 7px;
+  color: var(--navy);
+  font: 600 1rem/1.5 var(--sans);
+}
+
+.curso-aprendizajes {
+  padding-left: 18px;
+  list-style: disc;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.curso-aprendizajes li::marker {
+  color: var(--gold-d);
+}
+
+.curso-aprendizajes li + li {
+  margin-top: 8px;
+}
+
+.nivel-vacio {
+  color: var(--muted);
+  text-align: center;
+}
+
+@media (max-width: 1020px) {
+  .nivel-section {
+    scroll-margin-top: 110px;
+  }
+
+  .nivel-mosaico {
+    grid-template-columns: minmax(220px, 0.85fr) minmax(0, 1.8fr);
+  }
+
+  .curso-tab {
+    gap: 12px;
+    padding-inline: 12px;
+  }
+}
+
+@media (max-width: 760px) {
+  .nivel-section {
+    padding-block: 60px;
+  }
+
+  .nivel-head {
+    margin-bottom: 32px;
+  }
+
+  .nivel-mosaico {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+  }
+
+  .nivel-selector-titulo {
+    margin-bottom: 10px;
+  }
+
+  .nivel-cursos {
+    flex-direction: row;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x proximity;
+    scrollbar-width: thin;
+    scrollbar-color: var(--gold) var(--cream);
+    padding: 6px 4px 12px;
+    margin: -6px -4px -12px;
+  }
+
+  .curso-tab {
+    flex: 0 0 174px;
+    padding: 12px;
+    scroll-snap-align: start;
+  }
+
+  .curso-icono {
+    flex-basis: 38px;
+    width: 38px;
+    height: 38px;
+    font-size: 1.6rem;
+  }
+
+  .curso-icono svg {
+    width: 37px;
+    height: 37px;
+  }
+}
+
+@media (max-width: 480px) {
+  .curso-panel {
+    padding: 24px 20px;
+  }
+
+  .curso-areas {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .curso-tab {
+    transition: none;
+  }
+}
